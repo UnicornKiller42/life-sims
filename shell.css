@@ -1,0 +1,37 @@
+:root { --bg: #000; --ink: #d0d0d0; --dim: #6a6a6a; --bright: #ffffff; }
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--ink);
+  font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+body { display: flex; flex-direction: column; overflow: hidden; }
+.bar { flex: none; padding: max(6px, env(safe-area-inset-top)) 12px 6px; border-bottom: 1px solid var(--dim); }
+.line { white-space: pre-wrap; }
+.brand { color: var(--bright); letter-spacing: 0.14em; }
+.what, .dim { color: var(--dim); }
+.hint { color: var(--ink); }
+.switch { display: inline; color: var(--dim); }
+.switch button {
+  font: inherit;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  padding: 4px 6px;
+  margin: 0 2px;
+  line-height: 1.2;
+}
+.switch button[aria-current="true"] { color: var(--bg); background: var(--bright); }
+#frames { flex: 1 1 auto; position: relative; min-height: 0; }
+#frames iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; background: var(--bg); }
+#frames iframe[hidden] { display: none; }
+@media (hover: none), (max-width: 600px) {
+  .keys { display: none; }
+}
+@media (max-width: 900px) {
+  html, body { font-size: 11px; }
+  .bar { padding: max(4px, env(safe-area-inset-top)) 10px 4px; }
+  .switch button { padding: 8px 8px; }
+}

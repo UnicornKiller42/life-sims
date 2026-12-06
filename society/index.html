@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="A tiny society that runs on four simple rules. Watch groups form, share and steal." />
+    <title>Small Society</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23000'/%3E%3Ctext x='2' y='13' font-family='monospace' font-size='14' fill='%2333ff33'%3E@%3C/text%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <main id="stage">
+      <header class="top">
+        <div class="brand">SMALL SOCIETY</div>
+        <nav class="controls" role="group" aria-label="Controls">
+          <button id="play" type="button" aria-pressed="false"><span id="play-txt">[spc] pause</span></button>
+          <span class="speed" role="group" aria-label="Speed">
+            <button type="button" data-speed="1">[1]</button>
+            <button type="button" data-speed="2" class="on">[2]</button>
+            <button type="button" data-speed="4">[3]</button>
+            <button type="button" data-speed="8">[4]</button>
+            <span class="unit">speed</span>
+          </span>
+          <button id="winter" type="button" aria-pressed="false">[w] winter</button>
+          <button id="new" type="button">[n] new</button>
+        </nav>
+      </header>
+
+      <aside class="rules" id="rules-box" aria-label="The rules">
+        <button class="rules-toggle" type="button" id="rules-toggle" aria-expanded="true">rules</button>
+        <pre class="listing" id="rule-list">1. EAT    if hungry
+2. MOVE   toward food, stay near kin
+3. BREED  if fed; child inherits nature
+4. MEET   kin: share.  stranger: maybe steal
+
+. : ,  food
+@ % &amp; * + o $ =  family
+dim = share    bright = steal    ! = just robbed</pre>
+      </aside>
+
+      <div id="view">
+        <canvas id="world" aria-label="A living map of people and food, drawn with text characters"></canvas>
+      </div>
+
+      <footer class="status" id="status" aria-live="off">DAY 0  POP --  GROUPS --  SHARE --  STEAL --</footer>
+
+      <div class="loading" id="loading">loading.</div>
+      <div class="fallback" id="fallback" hidden>
+        <p>This page needs WebAssembly, which this browser does not support.</p>
+      </div>
+    </main>
+    <script src="js/main.js"></script>
+  </body>
+</html>
