@@ -12,10 +12,10 @@
   <body>
     <header class="bar">
       <div class="line"><span class="brand">LIFE SIMS</span>  <span class="what">three tiny worlds that run themselves. watch, or poke them.</span></div>
-      <div class="line"><nav class="switch" aria-label="Pick a world">[<button type="button" data-sim="civ">civ</button>|<button type="button" data-sim="society">society</button>|<button type="button" data-sim="cells">cells</button>]</nav><span class="dim">  tap a name to switch<span class="keys">, or press [ and ]</span></span></div>
+      <div class="line"><nav class="switch" aria-label="Pick a world">[<button type="button" data-sim="civ">civ</button>|<button type="button" data-sim="society">society</button>|<button type="button" data-sim="cells">cells</button>]</nav><span class="share">  [<button type="button" id="copy-link" aria-live="polite">copy link</button>]<span id="copy-status" class="dim" hidden></span></span><span class="dim nudge">  tap a name to switch<span class="keys">, or press [ and ]</span></span></div>
       <div class="line hint" id="hint"></div>
     </header>
     <main id="frames"></main>
-    <script src="shell.js"></script>
+    <script type="module" src="shell.js"></script>
   </body>
 </html>
