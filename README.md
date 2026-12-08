@@ -6,7 +6,7 @@ Three tiny worlds that run themselves in your browser, all drawn with plain text
 - **society** (Rust compiled to WebAssembly): people eat, move toward food, have children who inherit their nature, share with kin and sometimes steal from strangers. Press `[w]` for a hard winter where food runs short for a while.
 - **cells** (C compiled to WebAssembly): colored species of cells live by Life-like rules, fight for space, grow old and mutate into new species. Tap the grid to drop in a new species.
 
-Keys inside every world: `space` pause, `1`-`4` speed, `n` new world. `[` and `]` switch worlds.
+Keys inside every world: `space` pause, `1`-`4` speed, `n` new world. `[` and `]` switch worlds. In cells, `.` steps one generation (and pauses if it is running).
 
 A world you switch away from waits for you: it pauses and picks up again when you come back.
 

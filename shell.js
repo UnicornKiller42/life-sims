@@ -5,7 +5,7 @@ import { SIMS, parseHash, makeHash, shareUrl } from './shell-hash.js';
 const HINT = {
   civ: ['civ: peoples settle, trade, go to war, catch plagues and fall apart. tap a town or a traveler to follow it.', '[spc] pause  [1-4] speed  [n] new world'],
   society: ['society: people eat, move, have children, share with kin and steal from strangers. [w] sends a hard winter.', '[spc] pause  [1-4] speed  [w] winter  [n] new'],
-  cells: ['cells: colored species live, fight and mutate by Life-like rules. tap the grid to drop in a new species.', '[spc] pause  [1-4] speed  [n] new'],
+  cells: ['cells: colored species live, fight and mutate by Life-like rules. tap the grid to drop in a new species.', '[spc] pause  [.] step  [1-4] speed  [n] new'],
 };
 const host = document.getElementById('frames');
 const frames = {};

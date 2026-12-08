@@ -172,12 +172,24 @@ function newWorld(s) {
 
 $('play').addEventListener('click', () => setPaused(!paused));
 $('new').addEventListener('click', () => newWorld(Math.floor(Math.random() * 90000) + 1000));
+
+// Step: pause if running, then advance exactly one generation.
+function stepOnce() {
+  if (!sim) return;
+  if (!paused) setPaused(true);
+  tickAcc = 0;
+  sim.sim_step();
+  frame();
+  updateStats();
+}
+$('step').addEventListener('click', stepOnce);
 document.querySelectorAll('[data-speed]').forEach((b) => b.addEventListener('click', () => setSpeed(+b.dataset.speed)));
 
 window.addEventListener('keydown', (e) => {
   if (e.metaKey || e.ctrlKey || e.altKey) return;
   if (e.key === ' ') { e.preventDefault(); setPaused(!paused); }
   else if (e.key === 'n' || e.key === 'N') $('new').click();
+  else if (e.key === '.') { e.preventDefault(); stepOnce(); }
   else if (e.key >= '1' && e.key <= '4') setSpeed([1, 2, 4, 8][+e.key - 1]);
 });
 

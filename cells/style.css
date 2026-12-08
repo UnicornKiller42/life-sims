@@ -102,6 +102,10 @@ pre { margin: 0; font: inherit; white-space: pre; }
   html, body { font-size: 11px; }
   .top { padding: max(6px, env(safe-area-inset-top)) 10px 2px; }
   button { padding: 9px 5px; }
+  /* keep pause, speed, step and new on one row on phones down to 360px */
+  .controls { gap: 0 2px; }
+  .controls button { padding-left: 2px; padding-right: 2px; }
+  .unit { margin: 0 5px 0 3px; }
   .body { flex-direction: column; }
   .side { width: auto; border-left: 0; border-top: 1px solid var(--dim); padding: 2px 10px 4px; }
   .rules-toggle { display: inline-block; }
